@@ -1,0 +1,13 @@
+import { impactMeasurementPlan } from "../demoCorporateData";
+
+export const ImpactTab = () => <section className="sv-enterprise-section">
+  <div className="sv-section-heading"><div><p className="sv-eyebrow">IMPACTO ESPERADO · A VALIDAR</p><h2>Eficiência operacional</h2><p>Como acompanhar se uma jornada melhor orientada reduz retrabalho e sobrecarga e facilita a adaptação.</p></div><span className="sv-sample-pill">Plano de mensuração</span></div>
+  <div className="sv-impact-intro-grid">
+    <article className="sv-impact-intro"><span className="sv-impact-icon">↘</span><div><b>Reduzir retrabalho</b><p>Mais clareza sobre tarefas e processos desde o início.</p></div></article>
+    <article className="sv-impact-intro"><span className="sv-impact-icon">◷</span><div><b>Aliviar a sobrecarga</b><p>Centralizar orientações recorrentes e organizar acompanhamentos.</p></div></article>
+    <article className="sv-impact-intro"><span className="sv-impact-icon">↗</span><div><b>Facilitar adaptação</b><p>Guiar os primeiros dias com missões, desafios e feedbacks.</p></div></article>
+  </div>
+  <article className="sv-panel"><div className="sv-panel-heading"><div><h3>Indicadores para validar o impacto</h3><p>Plano de mensuração para um piloto empresarial.</p></div><span className="sv-soft-label">Sem resultados presumidos</span></div><div className="sv-table-scroll"><table className="sv-table sv-corporate-table"><thead><tr><th>INDICADOR</th><th>O QUE RESPONDE</th><th>FONTE DE DADOS</th><th>FREQUÊNCIA</th><th>STATUS</th></tr></thead><tbody>{impactMeasurementPlan.map((row) => <tr key={row.indicator}><td><b>{row.indicator}</b></td><td>{row.question}</td><td>{row.source}</td><td>{row.cadence}</td><td><span className="sv-pill-status pending">{row.status}</span></td></tr>)}</tbody></table></div></article>
+  <article className="sv-panel sv-pilot-note"><div><p className="sv-eyebrow">PRÓXIMO PASSO COM UMA EMPRESA-PILOTO</p><h3>Comparar uma linha de base com o acompanhamento após a implantação.</h3><p>Antes de atribuir uma redução ao THE FIRST DAY, registrar os indicadores atuais, definir o período de observação e comparar coortes equivalentes. Só então o painel poderá apresentar variações como resultados observados.</p></div><div className="sv-pilot-stages"><span>01 · Linha de base</span><span>02 · Piloto</span><span>03 · Comparação</span></div></article>
+  <div className="sv-enterprise-footnote">A plataforma pode organizar e acompanhar esses indicadores. A redução de retrabalho, de horas de supervisão ou o aumento de retenção é uma hipótese de impacto que depende de mensuração em clientes reais.</div>
+</section>;

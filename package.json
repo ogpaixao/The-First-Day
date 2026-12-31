@@ -1,0 +1,30 @@
+{
+  "name": "the-first-day",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "build:single": "vite build -c vite.single.config.ts",
+    "dev:mobile": "vite --host 0.0.0.0"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^1.70.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "description": "Gamified corporate onboarding prototype with an interactive employee journey and a People Experience supervisor dashboard.",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

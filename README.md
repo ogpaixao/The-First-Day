@@ -1,119 +1,171 @@
 # THE FIRST DAY
 
-**O melhor trajeto para seu onboarding e seus primeiros dias.**
-
-THE FIRST DAY é um protótipo de plataforma de onboarding corporativo que combina uma jornada gamificada para novos colaboradores com um painel de acompanhamento para RH e liderança.
-
 ![THE FIRST DAY — Onboarding & People Experience](docs/assets/portfolio-banner.svg)
 
-> **Status:** protótipo de portfólio e demonstração. Não é um produto pronto para produção e não possui backend, autenticação ou integração com sistemas corporativos.
+**O melhor trajeto para seu onboarding e seus primeiros dias.**
 
-## Problema
+THE FIRST DAY é um protótipo de plataforma de onboarding corporativo que combina uma experiência gamificada para novos colaboradores com um painel de acompanhamento para RH e liderança.
 
-Os primeiros dias em uma empresa podem ser marcados por pouca socialização, falta de orientação e acompanhamento, dificuldade para saber a quem recorrer e adaptação pouco estruturada.
+A proposta é tornar os primeiros dias mais guiados, sociais e interativos — e dar à empresa visibilidade sobre tarefas, treinamentos, conexões, feedbacks e pontos que precisam de acompanhamento.
 
-THE FIRST DAY explora uma experiência guiada, social e interativa para ajudar novos colaboradores a conhecer pessoas, processos e expectativas — enquanto oferece ao RH uma visão organizada das etapas de onboarding.
+> **Status:** protótipo de portfólio / demonstração. Não é um produto pronto para produção e não possui backend, autenticação ou integração com sistemas corporativos.
+
+## Visão do produto
+
+O projeto parte de quatro desafios comuns na chegada de uma pessoa a uma empresa:
+
+- pouca socialização nos primeiros dias;
+- falta de orientação e acompanhamento;
+- dificuldade para saber a quem recorrer;
+- adaptação pouco estruturada.
+
+A plataforma explora uma jornada interativa para aproximar o colaborador da equipe e dos processos. Em paralelo, o painel administrativo organiza indicadores que podem ajudar RH e gestores a acompanhar essa jornada.
 
 ## Experiências incluídas
 
-### 1. Primeira semana — Os Estagiários
+### 1. Primeira semana — *Os Estagiários*
+
 - Cutscene de recepção: Bia dá boas-vindas e apresenta a prancheta de objetivos.
-- Escritório 2D top-down com personagens e objetos interativos.
-- Nove funcionários fictícios, com perfis, trajetórias e conexões profissionais.
-- Missões, pistas, caderneta de conhecimentos e desafios em equipe.
+- Exploração de escritório 2D top-down e interação com personagens e objetos.
+- Nove funcionários fictícios, com diálogos, áreas, experiências e conexões.
+- Missões principais e secundárias, pistas e caderneta de conhecimentos.
+- Desafios de equipe e decisões contextualizadas.
 - Evento surpresa com solicitação de cliente e decisão sob pressão.
 
 ### 2. Rede da Aurora
+
 - Diretório de nove perfis profissionais totalmente fictícios.
 - Consulta de trajetória, competências, curiosidades e conexões entre colegas.
-- Construção de uma rede de apoio para a etapa seguinte.
+- Possibilidade de construir uma rede de apoio para a etapa seguinte.
 
-Os perfis são criações narrativas do projeto. Não representam pessoas reais e não reproduzem perfis do LinkedIn.
+Os perfis são criações narrativas do projeto. Não representam pessoas reais e não são cópias de perfis do LinkedIn.
 
 ### 3. Fechamento do mês
+
 - Segunda fase narrativa com três dias úteis restantes para uma meta comercial ambiciosa.
-- Três contas B2B fictícias: LumePlay, Banco Horizonte e Rede Prisma.
+- Três contas e contextos B2B fictícios: LumePlay, Banco Horizonte e Rede Prisma.
 - Quinze decisões — cinco por oportunidade — com feedback e consequências.
+- Necessidade de envolver as pessoas certas antes de assumir compromissos comerciais.
 - Registro das respostas e do resultado simulado no relatório da experiência.
 
-Nomes de empresas, contratos, valores, metas e resultados são fictícios.
+Todos os nomes de empresas, contratos, valores, metas e resultados dessa fase são fictícios. Os valores não representam clientes, transações ou dados financeiros reais.
 
-### 4. Supervisor Dashboard
-Painel administrativo independente, com áreas para:
-- Visão geral de admissões, jornadas, tarefas, treinamentos e feedbacks.
-- Socialização: buddy, primeiro contato e conexões entre áreas.
-- Acompanhamento de responsáveis, prazos e pendências.
-- Adaptação: check-ins demonstrativos D+7, D+15 e D+30.
-- Impacto operacional: plano de medição de retrabalho, horas de acompanhamento, tempo até autonomia, dúvidas recorrentes e retenção.
-- Importação e consulta dos relatórios JSON gerados pelas sessões do jogo.
+### 4. Supervisor Dashboard — THE FIRST DAY
 
-O painel separa dados corporativos demonstrativos dos dados de sessão efetivamente exportados pelo jogo.
+Painel administrativo independente, com seções para:
+
+- **Visão geral:** admissões, jornadas, tarefas, treinamentos e feedbacks.
+- **Socialização:** buddy, primeiro contato e conexões entre áreas.
+- **Acompanhamento:** tarefas, responsáveis, prazos e pendências.
+- **Adaptação:** check-ins demonstrativos D+7, D+15 e D+30.
+- **Impacto operacional:** plano de medição de retrabalho, horas de acompanhamento, tempo até autonomia, dúvidas recorrentes e retenção.
+- **Dados do jogo:** importação e consulta dos relatórios JSON gerados pelas sessões.
+
+O dashboard separa o conjunto corporativo fictício dos dados de sessão efetivamente exportados pelo jogo.
 
 ## Stack técnica
 
-- React 18, TypeScript e Vite.
-- Lucide React.
-- CSS responsivo e SVG.
-- localStorage para persistência local de relatórios.
+- **React 18** — interface e composição de componentes.
+- **TypeScript** — tipagem do estado, conteúdo e relatórios.
+- **Vite** — desenvolvimento e build.
+- **Lucide React** — ícones.
+- **CSS** — identidade visual e layouts responsivos.
+- **localStorage** — persistência local dos relatórios de demonstração.
 
 ## Executar localmente
 
-Requisitos: Node.js 20+ e npm.
+Requisitos: Node.js LTS (recomendado Node 20 ou superior) e npm.
 
 ```bash
+# 1. Instale as dependências
 npm install
+
+# 2. Inicie o servidor de desenvolvimento
 npm run dev
+
+# 3. Gere o build de produção
 npm run build
+
+# 4. Visualize o build localmente
 npm run preview
 ```
 
-Para testar em celular na mesma rede Wi-Fi:
+O Vite exibirá o endereço local, normalmente `http://localhost:5173`.
+
+Para testar em um celular conectado à mesma rede Wi-Fi:
 
 ```bash
 npm run dev:mobile
 ```
 
-## Estrutura
+Depois, abra no celular o endereço de rede exibido pelo Vite. No Windows, também é possível executar `scripts/ABRIR-NO-CELULAR.bat`.
+
+## Estrutura do projeto
 
 ```text
 src/
-├── App.tsx
-├── brand/                 # Marca, HUD e tela inicial
-├── components/game/       # Cutscenes, diálogos, missões e desafios
-├── game/                  # Estado, conteúdo, regras e mundo
-│   └── world/              # Mapa e renderização top-down
-└── supervisor/            # Dashboard e componentes administrativos
+├── App.tsx                 # Entrada e composição dos fluxos do jogo/painel
+├── main.tsx                # Inicialização React
+├── brand/                  # Marca, HUD e tela inicial
+├── components/game/        # Cutscenes, diálogos, missões e desafios
+├── game/                   # Estado, conteúdo, regras e mundo do jogo
+│   └── world/              # Mapa, personagens e renderização top-down
+└── supervisor/             # Dashboard, adaptadores e componentes de RH
 
-docs/                      # Arquitetura, privacidade, pitch e roadmap
-.github/workflows/         # Build automatizado
+docs/
+├── ARCHITECTURE.md         # Organização e fluxo dos módulos
+├── DATA-AND-PRIVACY.md     # Origem, limites e tratamento dos dados
+├── DEMO-SCRIPT.md          # Roteiro sugerido para apresentar o produto
+├── PORTFOLIO-PITCH.md      # Resumo do produto e do problema resolvido
+├── ROADMAP.md              # Próximas evoluções
+└── history/                # Documentação das versões e sprints
+```
+
+## Arquitetura resumida
+
+```mermaid
+flowchart TD
+    A[THE FIRST DAY] --> B[Experiência do colaborador]
+    A --> C[Supervisor Dashboard]
+    B --> D[Primeira semana]
+    D --> E[Rede da Aurora]
+    E --> F[Fechamento do mês]
+    D --> G[Relatório JSON da sessão]
+    F --> G
+    G --> H[Importação e adaptação dos dados]
+    H --> C
+    C --> I[Visão geral, socialização, acompanhamento, adaptação e impacto]
 ```
 
 ## Integridade dos dados e limitações
 
-- Os dados de 42 admissões, tarefas, check-ins e taxas do dashboard são **fictícios e demonstrativos**.
-- Os relatórios do jogo descrevem ações em uma simulação; não são avaliações definitivas de competência ou desempenho profissional.
-- Redução de retrabalho, sobrecarga e tempo de adaptação são impactos esperados que ainda precisam ser medidos em um piloto.
-- Os relatórios ficam no navegador (localStorage) e podem ser exportados/importados em JSON.
-- A rota separada do dashboard não é um controle de acesso.
-- Não há backend, autenticação, autorização por perfil, isolamento entre empresas ou trilha de auditoria.
+Este repositório contém dados demonstrativos. Antes de interpretar os indicadores, considere:
 
-Antes de usar dados reais, serão necessários controles de acesso, segurança, governança e avaliação das obrigações aplicáveis da LGPD.
+1. O conjunto corporativo de 42 admissões, check-ins, tarefas e taxas é **fictício** e serve para demonstrar como um dashboard poderia ser organizado.
+2. Os relatórios do jogo descrevem decisões e ações dentro de uma simulação. Eles não são avaliações definitivas de competência ou desempenho profissional.
+3. Os ganhos esperados — como menos retrabalho, menor sobrecarga ou adaptação mais rápida — ainda precisam ser medidos em um piloto com uma empresa.
+4. Os relatórios são armazenados no navegador (`localStorage`) e podem ser exportados/importados em JSON. Não há sincronização entre dispositivos.
+5. A rota separada do Supervisor Dashboard é apenas uma escolha de navegação. **Uma URL não divulgada não é controle de acesso.**
+6. O projeto não implementa autenticação, autorização por perfil, backend, banco central, isolamento entre empresas ou trilhas de auditoria.
 
-## Documentação
+Antes de qualquer uso com dados reais, será necessário implementar controles de acesso, governança, segurança, retenção e exclusão de dados, além de avaliar as obrigações aplicáveis da LGPD.
+
+## Documentação complementar
 
 - [Arquitetura](docs/ARCHITECTURE.md)
 - [Dados, privacidade e limitações](docs/DATA-AND-PRIVACY.md)
 - [Roteiro de demonstração](docs/DEMO-SCRIPT.md)
 - [Resumo para portfólio](docs/PORTFOLIO-PITCH.md)
 - [Roadmap](docs/ROADMAP.md)
+- [Metadados sugeridos para o GitHub](docs/PORTFOLIO-METADATA.md)
 - [Checklist de autoria e licença](docs/OWNERSHIP-AND-LICENSE.md)
 - [Histórico de desenvolvimento](docs/history/)
 
 ## Créditos, autoria e licença
 
-Antes da publicação pública, confirme a titularidade do código, conteúdo, marca e materiais visuais com todas as pessoas que contribuíram. Registre corretamente as contribuições e verifique as licenças dos recursos de terceiros.
+Antes de tornar o repositório público, confirme a titularidade do código, conteúdo, marca e materiais visuais com todas as pessoas que contribuíram para o projeto. Registre corretamente as contribuições individuais e verifique as licenças de quaisquer recursos de terceiros.
 
-**Nenhuma licença open-source foi atribuída.** A publicação deste repositório não concede direitos de reutilização, modificação ou redistribuição além dos previstos pela legislação aplicável e pelos direitos dos titulares.
+**Licença ainda não definida.** Este repositório não concede, por enquanto, uma licença de uso, modificação ou redistribuição. Não adicione uma licença open-source sem autorização de todos os titulares.
 
 ---
 
